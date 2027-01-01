@@ -5863,6 +5863,7 @@
 5dfp.com 114.114.114.114
 5dfsd2.com 114.114.114.114
 5dgz.com 114.114.114.114
+5dinc.com 114.114.114.114
 5ding.com 114.114.114.114
 5dmail.net 114.114.114.114
 5dplay.net 114.114.114.114
@@ -9028,6 +9029,7 @@ adutp.com 114.114.114.114
 advance.ai 114.114.114.114
 advanced-microsemi.com 114.114.114.114
 advanced-pneumatics.com 114.114.114.114
+advantagex.co 114.114.114.114
 advertcn.com 114.114.114.114
 adveteran.com 114.114.114.114
 advich.com 114.114.114.114
@@ -9175,6 +9177,7 @@ agel-tech.com 114.114.114.114
 agelocer.com 114.114.114.114
 agenge.com 114.114.114.114
 agenow.com 114.114.114.114
+agentos-worker.net 114.114.114.114
 agentscope.io 114.114.114.114
 agentyun.com 114.114.114.114
 agentzh.org 114.114.114.114
@@ -11882,6 +11885,7 @@ attomotion.com 114.114.114.114
 attop.com 114.114.114.114
 attri.mobi 114.114.114.114
 attribuly.com 114.114.114.114
+attrifytech.com 114.114.114.114
 atuoyi.com 114.114.114.114
 atwbz.com 114.114.114.114
 atyomi.com 114.114.114.114
@@ -14301,6 +14305,7 @@ bidianbao.com 114.114.114.114
 bidianer.com 114.114.114.114
 bidingxing.com 114.114.114.114
 bidizhaobiao.com 114.114.114.114
+bidmatrixdsp.com 114.114.114.114
 bidns.net 114.114.114.114
 bidtoolads.com 114.114.114.114
 biduo.cc 114.114.114.114
@@ -19404,6 +19409,7 @@ chiefmore.com 114.114.114.114
 chiefpharma.com 114.114.114.114
 chieftin.org 114.114.114.114
 chietom.com 114.114.114.114
+chiffonmai.cloud 114.114.114.114
 chihao.com 114.114.114.114
 chihealbio.com 114.114.114.114
 chiheba.com 114.114.114.114
@@ -23064,6 +23070,7 @@ comnergy.com 114.114.114.114
 comocloud.net 114.114.114.114
 compal.com 114.114.114.114
 companydns.com 114.114.114.114
+compass-fit.jp 114.114.114.114
 compassedu.hk 114.114.114.114
 compevt.com 114.114.114.114
 compgoo.com 114.114.114.114
@@ -28997,6 +29004,7 @@ dwyunparking.com 114.114.114.114
 dwywood.com 114.114.114.114
 dwywooden.com 114.114.114.114
 dwz.lc 114.114.114.114
+dwz0.cc 114.114.114.114
 dwzhs.com 114.114.114.114
 dwzjd.com 114.114.114.114
 dx-job.com 114.114.114.114
@@ -30584,6 +30592,7 @@ eoacc2.com 114.114.114.114
 eoacme-dev.com 114.114.114.114
 eoaluminium.com 114.114.114.114
 eobuwieplonline.com 114.114.114.114
+eodeliver.com 114.114.114.114
 eoeandroid.com 114.114.114.114
 eoemarket.com 114.114.114.114
 eoemarket.net 114.114.114.114
@@ -40447,6 +40456,7 @@ hainanlecheng.com 114.114.114.114
 hainanruiyuan.com 114.114.114.114
 hainanwangdai.com 114.114.114.114
 hainanyouxi.com 114.114.114.114
+hainanyuanyu.com 114.114.114.114
 hainanyuyue.com 114.114.114.114
 hainanzuojia.com 114.114.114.114
 hainawater.com 114.114.114.114
@@ -41905,6 +41915,7 @@ healthcareol.net 114.114.114.114
 healthcareyun.com 114.114.114.114
 healthcn.com 114.114.114.114
 healthjd.com 114.114.114.114
+healthlinkiot.com 114.114.114.114
 healthr.com 114.114.114.114
 healthybaike.com 114.114.114.114
 healthych.com 114.114.114.114
@@ -42457,6 +42468,7 @@ heytapdownload.com 114.114.114.114
 heytapimage.com 114.114.114.114
 heytapmobi.com 114.114.114.114
 heytapugc.com 114.114.114.114
+heytapvideomode.com 114.114.114.114
 heytea.com 114.114.114.114
 heythings-iot.com 114.114.114.114
 heytime.com 114.114.114.114
@@ -45317,6 +45329,7 @@ huayulandmarkhotel.com 114.114.114.114
 huayun.com 114.114.114.114
 huayunfl.com 114.114.114.114
 huayuzj.com 114.114.114.114
+huazan.com 114.114.114.114
 huazhangautomation.com 114.114.114.114
 huazhanggroup.com 114.114.114.114
 huazhen-gs.com 114.114.114.114
@@ -54579,6 +54592,7 @@ kanshuge.com 114.114.114.114
 kanshuhai.com 114.114.114.114
 kanshushi.com 114.114.114.114
 kansp.com 114.114.114.114
+kantai8.com 114.114.114.114
 kantao.net 114.114.114.114
 kantianqi.net 114.114.114.114
 kantsuu.com 114.114.114.114
@@ -57453,6 +57467,7 @@ leisoon.com 114.114.114.114
 leisu.com 114.114.114.114
 leisu123.com 114.114.114.114
 leisuapi.com 114.114.114.114
+leisudata.com 114.114.114.114
 leisurelypanda.com 114.114.114.114
 leitaibio.com 114.114.114.114
 leiting.com 114.114.114.114
@@ -62426,6 +62441,8 @@ micro-bridge.com 114.114.114.114
 micro-game-client.com 114.114.114.114
 micro-x.net 114.114.114.114
 microad-cn.com 114.114.114.114
+microad.jp 114.114.114.114
+microad.net 114.114.114.114
 microaiav.com 114.114.114.114
 microbeee.com 114.114.114.114
 microbell.com 114.114.114.114
@@ -62802,6 +62819,7 @@ minip-service.com 114.114.114.114
 minipacs.com 114.114.114.114
 miniprogramadmin.com 114.114.114.114
 minirizhi.com 114.114.114.114
+miniscloud.com 114.114.114.114
 minisforum.com 114.114.114.114
 minishops.co 114.114.114.114
 miniso.com 114.114.114.114
@@ -63649,6 +63667,7 @@ moxiu.net 114.114.114.114
 moxuangenet.com 114.114.114.114
 moyangmoyang.com 114.114.114.114
 moyann.com 114.114.114.114
+moyincloud.com 114.114.114.114
 moyoyo.com 114.114.114.114
 moypk.com 114.114.114.114
 moyubuluo.com 114.114.114.114
@@ -64802,6 +64821,7 @@ nasgetinfo.com 114.114.114.114
 nasimobi.com 114.114.114.114
 nasinet.com 114.114.114.114
 naslab.club 114.114.114.114
+nassch.com 114.114.114.114
 nastcorp.com 114.114.114.114
 nasuiyile.com 114.114.114.114
 nasyeo.com 114.114.114.114
@@ -65613,6 +65633,7 @@ nightanddaythegame.com 114.114.114.114
 nightcity.pub 114.114.114.114
 nightmare.press 114.114.114.114
 nihao.net 114.114.114.114
+nihaocdn.com 114.114.114.114
 nihaodd.com 114.114.114.114
 nihaotv.net 114.114.114.114
 nihaotw.com 114.114.114.114
@@ -68398,6 +68419,7 @@ packetmania.net 114.114.114.114
 packsky.com 114.114.114.114
 packtom.com 114.114.114.114
 packty.com 114.114.114.114
+packyapi.com 114.114.114.114
 pacmantwo.com 114.114.114.114
 pacs-plus.com 114.114.114.114
 pactera.com 114.114.114.114
@@ -71597,6 +71619,7 @@ qingyun-it.com 114.114.114.114
 qingyun.com 114.114.114.114
 qingyuntrip.com 114.114.114.114
 qingyunzu.com 114.114.114.114
+qingyxr.com 114.114.114.114
 qingzhanshi.com 114.114.114.114
 qingzhicheng.com 114.114.114.114
 qingzhiwenku.com 114.114.114.114
@@ -74109,6 +74132,7 @@ roadqu.com 114.114.114.114
 roadsignads.com 114.114.114.114
 roadtoempress.com 114.114.114.114
 roadwaygroup.com 114.114.114.114
+roai.cloud 114.114.114.114
 roai.shop 114.114.114.114
 roaing.com 114.114.114.114
 robam.com 114.114.114.114
@@ -74438,6 +74462,7 @@ rtfzfl.com 114.114.114.114
 rthpc.com 114.114.114.114
 rtmap.com 114.114.114.114
 rtmobi.cc 114.114.114.114
+rtnsvc.com 114.114.114.114
 rtprc.org 114.114.114.114
 rtrrx.com 114.114.114.114
 rtsaas.com 114.114.114.114
@@ -77081,6 +77106,7 @@ shangluo.co 114.114.114.114
 shanglushan.com 114.114.114.114
 shanglv51.com 114.114.114.114
 shangnaxue.net 114.114.114.114
+shangou.com 114.114.114.114
 shangpin.com 114.114.114.114
 shangpinshou.com 114.114.114.114
 shangpo.com 114.114.114.114
@@ -84237,6 +84263,7 @@ tebie6.com 114.114.114.114
 tebiefuza.cloud 114.114.114.114
 tebiezhuan.com 114.114.114.114
 teboncapital.com 114.114.114.114
+tec-do.com 114.114.114.114
 tec73.com 114.114.114.114
 tecbbs.com 114.114.114.114
 tecenet.com 114.114.114.114
@@ -85115,6 +85142,7 @@ tianhejiayi.com 114.114.114.114
 tianheoil.com 114.114.114.114
 tianhepiano.com 114.114.114.114
 tianheplaza.com 114.114.114.114
+tianheshiye.com 114.114.114.114
 tianhetech.com 114.114.114.114
 tianhongchina.com 114.114.114.114
 tianhonglaser.com 114.114.114.114
@@ -92369,6 +92397,7 @@ wkddkyy.com 114.114.114.114
 wkdimg.com 114.114.114.114
 wkdty.com 114.114.114.114
 wkepu.com 114.114.114.114
+wkfm.net 114.114.114.114
 wkhub.com 114.114.114.114
 wkimg.com 114.114.114.114
 wklken.me 114.114.114.114
@@ -94841,6 +94870,7 @@ xianxwzj.com 114.114.114.114
 xianyang888.com 114.114.114.114
 xianyongyong.com 114.114.114.114
 xianyouhe.com 114.114.114.114
+xianyu.com 114.114.114.114
 xianyuange.com 114.114.114.114
 xianyudanji.net 114.114.114.114
 xianyugame.com 114.114.114.114
@@ -95157,6 +95187,7 @@ xiaopaitech.com 114.114.114.114
 xiaopaotec.com 114.114.114.114
 xiaopeiqing.com 114.114.114.114
 xiaopeng.com 114.114.114.114
+xiaopeng.link 114.114.114.114
 xiaophy.com 114.114.114.114
 xiaopi.com 114.114.114.114
 xiaopinchuxing.com 114.114.114.114
@@ -102135,6 +102166,7 @@ yunmengdata.com 114.114.114.114
 yunmianqian.com 114.114.114.114
 yunmoseo.com 114.114.114.114
 yunmoxing.com 114.114.114.114
+yunmu.plus 114.114.114.114
 yunn-tech.com 114.114.114.114
 yunna.me 114.114.114.114
 yunnan.vip 114.114.114.114
@@ -102606,6 +102638,7 @@ yxt.com 114.114.114.114
 yxtidc.com 114.114.114.114
 yxtk.xyz 114.114.114.114
 yxttzb.com 114.114.114.114
+yxtv.online 114.114.114.114
 yxtvg.com 114.114.114.114
 yxuankeji.com 114.114.114.114
 yxun.net 114.114.114.114
@@ -106355,6 +106388,7 @@ zmnedu.com 114.114.114.114
 zmnh.com 114.114.114.114
 zmnjtwx.com 114.114.114.114
 zmnoa.com 114.114.114.114
+zmoyun.com 114.114.114.114
 zmpal.com 114.114.114.114
 zmqdez.ru 114.114.114.114
 zmqh.com 114.114.114.114
